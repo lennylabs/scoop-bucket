@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Catalog and registry for reusable AI agent artifacts. Ships the podium CLI, podium-server (standalone registry), and podium-mcp (MCP bridge).",
   "homepage": "https://github.com/lennylabs/podium",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lennylabs/podium/releases/download/v0.7.0/podium-windows-amd64.zip",
-      "hash": "sha256:07ab5ecfc0b205f1e223d517deeea537bf18a623fa545c346c25405236da6578"
+      "url": "https://github.com/lennylabs/podium/releases/download/v0.8.0/podium-windows-amd64.zip",
+      "hash": "sha256:8448e543b53f2a087da67cf35d110c301a858d049bba03e7fb63065509a7341e"
     }
   },
   "bin": [
